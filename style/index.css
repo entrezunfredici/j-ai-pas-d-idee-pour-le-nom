@@ -1,0 +1,116 @@
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --radius-1: 6px;
+  --radius-2: 10px;
+  --shadow-1: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Entete + navbar */
+.site-header {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-nav {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: 0 var(--space-5);
+}
+
+.site-menu {
+  width: 100%;
+}
+
+.site-menu .mattrix__item {
+  border: none;
+  padding: 0;
+  background: transparent;
+}
+
+/* Style general des boutons */
+.btn {
+  appearance: none;
+  border: var(--btn-border-width, 5px) solid var(--color-btn-border);
+  background: var(--color-btn-bg);
+  color: var(--color-btn-text);
+  padding: var(--btn-padding-y, 8px) var(--btn-padding-x, 16px);
+  border-radius: var(--btn-radius, 12px);
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.btn:hover {
+  background: var(--color-btn-bg-hover);
+  border-color: var(--color-btn-border);
+  transform: translateY(-1px);
+}
+
+/* Les boutons de la navbar ont leurs propres couleurs */
+.site-nav .btn {
+  background: var(--color-nav-btn-bg);
+  border-color: var(--color-nav-btn-border);
+  color: var(--color-nav-btn-text);
+}
+
+.site-nav .btn:hover {
+  background: var(--color-nav-btn-bg-hover);
+}
+
+/* Bouton de la page courante */
+.site-nav .btn.is-active {
+  background: var(--color-nav-btn-active-bg);
+  border-color: var(--color-nav-btn-active-border);
+  color: var(--color-nav-btn-active-text);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Composant mattrix */
+.mattrix {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.mattrix__item {
+  padding: var(--space-3);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-1);
+  background: var(--color-surface);
+}
+
+.page {
+  padding: var(--space-5);
+}
+
+.example-area {
+  margin-top: var(--space-4);
+}

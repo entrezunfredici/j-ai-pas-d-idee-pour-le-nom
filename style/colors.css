@@ -1,0 +1,74 @@
+/* Couleurs du theme clair (defaut) */
+:root {
+  color-scheme: light dark;
+  --color-bg: #f7f7f8;
+  --color-surface: #ffffff;
+  --color-text: #1c1c1c;
+  --color-muted: #6b6f76;
+  --color-border: #e0e0e3;
+  --color-accent: #2563eb;
+  --color-accent-contrast: #ffffff;
+  /* Couleurs globales des boutons */
+  --color-btn-bg: #eef2f8;
+  --color-btn-bg-hover: #e0e7f2;
+  --color-btn-text: #1c1c1c;
+  --color-btn-border: #2563eb;
+  /* Couleurs des boutons de la navbar */
+  --color-nav-btn-bg: #e6efff;
+  --color-nav-btn-bg-hover: #d6e6ff;
+  --color-nav-btn-text: #0b1f4b;
+  --color-nav-btn-border: #3b82f6;
+  --color-nav-btn-active-bg: #2563eb;
+  --color-nav-btn-active-border: #1d4ed8;
+  --color-nav-btn-active-text: #ffffff;
+}
+
+/* Force le theme sombre quand data-theme="dark" */
+:root[data-theme="dark"] {
+  --color-bg: #0e1116;
+  --color-surface: #151a22;
+  --color-text: #eef0f4;
+  --color-muted: #a7afba;
+  --color-border: #2a313c;
+  --color-accent: #5b8cfe;
+  --color-accent-contrast: #0e1116;
+  /* Couleurs globales des boutons */
+  --color-btn-bg: #1b2230;
+  --color-btn-bg-hover: #253045;
+  --color-btn-text: #eef0f4;
+  --color-btn-border: #5b8cfe;
+  /* Couleurs des boutons de la navbar */
+  --color-nav-btn-bg: #1f2a44;
+  --color-nav-btn-bg-hover: #273357;
+  --color-nav-btn-text: #e2e8f0;
+  --color-nav-btn-border: #7aa2ff;
+  --color-nav-btn-active-bg: #3b82f6;
+  --color-nav-btn-active-border: #60a5fa;
+  --color-nav-btn-active-text: #0b1020;
+}
+
+/* Theme sombre auto si l'utilisateur prefere le sombre */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #0e1116;
+    --color-surface: #151a22;
+    --color-text: #eef0f4;
+    --color-muted: #a7afba;
+    --color-border: #2a313c;
+    --color-accent: #5b8cfe;
+    --color-accent-contrast: #0e1116;
+    /* Couleurs globales des boutons */
+    --color-btn-bg: #1b2230;
+    --color-btn-bg-hover: #253045;
+    --color-btn-text: #eef0f4;
+    --color-btn-border: #5b8cfe;
+    /* Couleurs des boutons de la navbar */
+    --color-nav-btn-bg: #1f2a44;
+    --color-nav-btn-bg-hover: #273357;
+    --color-nav-btn-text: #e2e8f0;
+    --color-nav-btn-border: #7aa2ff;
+    --color-nav-btn-active-bg: #3b82f6;
+    --color-nav-btn-active-border: #60a5fa;
+    --color-nav-btn-active-text: #0b1020;
+  }
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Base Site</title>
+    <!-- Couleurs globales (clair/sombre) -->
+    <link rel="stylesheet" href="style/colors.css" />
+    <!-- Forme des composants (rayon, bordures, padding des boutons) -->
+    <link rel="stylesheet" href="style/components.css" />
+    <!-- Styles de base + composants -->
+    <link rel="stylesheet" href="style/index.css" />
+  </head>
+  <body>
+    <!-- Header avec le conteneur de navigation -->
+    <header class="site-header">
+      <nav class="site-nav" id="site-nav"></nav>
+    </header>
+    <!-- Bundle des composants (fonctionne sans serveur local) -->
+    <script src="compnents/bundle.js"></script>
+    <!-- Script de page : construit la navbar -->
+    <script src="main.js"></script>
+  </body>
+</html>

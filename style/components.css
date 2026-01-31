@@ -1,0 +1,7 @@
+/* Reglages de forme des boutons (facile a modifier) */
+:root {
+  --btn-border-width: 5px;
+  --btn-radius: 12px;
+  --btn-padding-y: 8px;
+  --btn-padding-x: 16px;
+}
